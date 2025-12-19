@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Post Office Pay‑in Slip</title>
+  <link rel="icon" href="India-Post_Preview.png">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 12px;
+    }
+    .page {
+      width: 950px;
+      margin: 20px auto;
+      border: 1px solid #000;
+      padding: 10px;
+    }
+    .row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .slip {
+      width: 50%;
+      border-left: 1px solid #000;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+    .slip:first-child {
+      border-left: none;
+    }
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 5px;
+    }
+    .logo-box {
+      width: 70px;
+      height: 40px;
+      border: 1px solid #000;
+    }
+    .title {
+      text-align: center;
+      font-weight: bold;
+      font-size: 13px;
+    }
+    .section {
+      border: 1px solid #000;
+      padding: 4px 6px;
+      margin-bottom: 4px;
+    }
+    .label {
+      font-weight: bold;
+    }
+    .line {
+      border-bottom: 1px dotted #000;
+      display: inline-block;
+      width: 100%;
+      height: 10px;
+    }
+    .small-box {
+      border: 1px solid #000;
+      padding: 2px 4px;
+      font-size: 11px;
+      display: inline-block;
+      margin-right: 4px;
+    }
+    .account-number {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 2px;
+      margin-top: 4px;
+    }
+    .account-number div {
+      border: 1px solid #000;
+      height: 16px;
+    }
+    .footer-row {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 12px;
+    }
+    .oval {
+      width: 90px;
+      height: 55px;
+      border: 1px solid #000;
+      border-radius: 50%;
+      text-align: center;
+      font-size: 10px;
+      padding-top: 18px;
+      box-sizing: border-box;
+    }
+    .sign-box {
+      width: 180px;
+      height: 45px;
+      border: 1px solid #000;
+    }
+    .tiny {
+      font-size: 9px;
+    }
+  </style>
+</head>
+<body>
+  <center><p>🎯
+<strong><bold><h1>"You can submit your application form here and view the instructional video for assistance."</h1></bold></strong>
+
+
+</p>
+    this full form Post office saving bank </p>
+  <div class="page">
+    <div class="title">Pay in Slip</div>
+
+    <div class="row">
+      <!-- Left slip (Counterfoil for customer) -->
+      <div class="slip">
+        <div class="header-top">
+          <div class="logo-box"></div>
+          <div style="text-align:center; flex:1; margin:0 10px;">
+            <div><strong>🏤POST OFFICE SAVINGS BANK</strong></div>
+            <div class="tiny">(Counterfoil for customer)</div>
+          </div>
+          <div>
+            <span class="label">Date:</span>
+            <span class="small-box">D</span><span class="small-box">D</span>
+            <span class="small-box">M</span><span class="small-box">M</span>
+            <span class="small-box">Y</span><span class="small-box">Y</span>
+            <span class="small-box">Y</span><span class="small-box">Y</span>
+          </div>
+        </div>
+
+        <div class="section">
+          <div><span class="label">Post Office:</span> <span class="line"></span></div>
+          <div style="margin-top:4px;">
+            <span class="label">Account Type:</span>
+            <span class="small-box">SB</span>
+            <input type="checkbox">
+            <span class="small-box">RD</span>
+            <input type="checkbox">
+            <span class="small-box">TD</span>
+            <input type="checkbox">
+            <span class="small-box">MIS</span>
+            <input type="checkbox">
+            <span class="small-box">SCSS</span>
+            <input type="checkbox">
+            <span class="small-box">PPF</span>
+            <input type="checkbox">
+            <span class="small-box">SSA</span>
+            <input type="checkbox">
+            <span class="small-box">KVP</span>
+            <input type="checkbox">
+            <span class="small-box">NSC</span>
+            <input type="checkbox">
+            <span class="small-box">Other</span>
+            <input type="checkbox">
+          </div>
+          <div style="margin-top:4px;">
+            <span class="label">Account Number</span>
+            <div class="account-number">
+              <input type="text">
+              <div></div><div></div><div></div><div></div>
+              <div></div><div></div><div></div><div></div>
+              <div></div><div></div><div></div><div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div>Pay into the credit of Mr./Mrs./Ms.<input type="text"><span class="line"></span></div>
+          <div>Rupees (In words)<input type="text"> <span class="line"></span></div>
+          <div>by Cash/DD/Cheque No.<input type="text"> <span class="line" style="width:60%;"></span></div>
+          <div>Date: <input type="date"><span class="line" style="width:35%;"></span>
+            <span style="float:right;border:1px solid #000;padding:2px 10px;">₹ ............ /</span>
+          </div>
+          <div>Bank’s Name and IFSC Code: <input type="text"><span class="line"></span></div>
+        </div>
+
+        <div class="section">
+          <div class="label">Break up of Deposit:</div>
+          <div>In case of RD:- for the month(s) <input type="text"><span class="line" style="width:45%;"></span></div>
+          <div>Rebate amount<input type="text"> <span class="line" style="width:25%;"></span>
+            Default amount<input type="text"> <span class="line" style="width:25%;"></span></div>
+          <div>In case of PPF/SSA:- for the Financial year <span class="line" style="width:40%;"></span></div>
+          <div>Default amount <input type="text"><span class="line" style="width:30%;"></span></div>
+          <div>Loan Repayment <input type="text"><span class="line" style="width:30%;"></span>
+            Interest on loan <input type="text"><span class="line" style="width:30%;"></span></div>
+        </div>
+
+        <div class="footer-row">
+          <div class="oval">Date Stamp</div>
+          <input type="text">
+          <div>
+            Initial of PA/SPM/GDS BPM<br/>
+            <div class="sign-box"></div>
+            <input type="text"> 
+          </div>
+        </div>
+      </div>
+
+      <!-- Right slip (Main slip) -->
+      <div class="slip">
+        <div class="header-top">
+          <div class="logo-box"></div>
+          <div style="text-align:center; flex:1; margin:0 10px;">
+            <strong>🏤POST OFFICE SAVINGS BANK</strong>
+          </div>
+          <div style="text-align:right;">
+            <div>Account Type:
+              <span class="small-box">SB</span>
+              <input type="checkbox">
+              <span class="small-box">RD</span>
+              <input type="checkbox">
+              <span class="small-box">TD</span>
+              <input type="checkbox">
+              <span class="small-box">MIS</span>
+              <input type="checkbox">
+              <span class="small-box">SCSS</span>
+              <input type="checkbox">
+              <span class="small-box">PPF</span>
+              <input type="checkbox">
+              <span class="small-box">SSA</span>
+              <input type="checkbox">
+              <span class="small-box">KVP</span>
+              <input type="checkbox">
+              <span class="small-box">NSC</span>
+              <input type="checkbox">
+            </div>
+            <div>Transaction ID:<input type="text"> <span class="line" style="width:120px;"></span></div>
+          </div>
+        </div>
+
+        <div class="section">
+          <div>Post Office: <input type="text"><span class="line"></span></div>
+          <div style="margin-top:4px;">
+            <span class="label">Account Number<input type="text"></span>
+            <div class="account-number">
+            </div>
+            <span style="margin-left:8px;" class="label">Date</span>
+            <form class="small-box">DD YY MM</form>
+            <input type="date">
+          </div>
+        </div>
+
+        <div class="section">
+          <div>Pay into the credit of Mr./Mrs./Ms. <input type="text"><span class="line"></span></div>
+          <div>Rupees (in words):<input type="text"> <span class="line"></span></div>
+          <div>by Cash/DD/Cheque No.<input type="text"> <span class="line" style="width:45%;"></span>
+            Date:<input type="date"> <span class="line" style="width:25%;"></span> (subject to realization)</div>
+          <div style="margin-top:4px;">
+            Bank’s Name <input type="text"><span class="line" style="width:45%;"></span>
+            Bank Branch IFS Code <input type="number"><span class="line" style="width:30%;"></span>
+          </div>
+        </div>
+
+        <div class="section">
+          <div class="label">Break up of Deposit:<input type="text"></div>
+          <div>In case of RD:- for the month(s)<input type="text"> <span class="line" style="width:40%;"></span>
+            rebate Amount <input type="number"><span class="line" style="width:20%;"></span>
+            default Amount<input type="number"> <span class="line" style="width:20%;"></span>
+          </div>
+          <div>In case of PPF/SSA:-<input type="number"> for the Financial Year <span class="line" style="width:40%;"></span>
+            default Amount <input type="number"><span class="line" style="width:20%;"></span></div>
+          <div>Loan Repayment<input type="number"> <span class="line" style="width:30%;"></span>
+            Interest on loan <input type="$ number"><span class="line" style="width:30%;"></span></div>
+        </div>
+
+        <div class="footer-row">
+          <div class="oval">Date Stamp</div>
+          <input type="number">
+          <div>
+            <div class="sign-box"></div>
+            Signature of Depositor
+            <input type="text">
+          </div>
+        </div>
+
+        <div style="margin-top:8px;font-size:10px;">
+          Depositor Name & Address <input type="text"><span class="line" style="width:70%;"></span><br/>
+          Mobile No.<input type="text"> <span class="line" style="width:30%;"></span>
+        </div>
+
+        <div style="margin-top:6px;font-size:9px;">
+          SB - Savings Account, RD - Recurring Deposit, MIS - Monthly Income Scheme,
+          SCSS - Senior Citizen Saving Scheme, PPF - Public Provident Fund, SSA - Sukanya Samriddhi Account,
+          TD - Time Deposit, KVP - Kisan Vikas Patra, NSC - National Savings Certificates.
+        </div>
+      </div>
+    </div>
+  </div>
+    <a href="https://www.indiapost.gov.in/">India Post Official (india.gov)</a>
+    <a href="customer.html/">⬇️Download PDF</a>
+
+  <p>Here to click the link </p>
+  <div>                                                                                       
+</body>
+</html>
